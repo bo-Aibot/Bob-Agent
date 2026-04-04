@@ -1,0 +1,9 @@
+# Local Agent Python - Requirements
+# Windows 免安装，直接: pip install -r requirements.txt
+
+httpx>=0.25.0        # HTTP 客户端（替代 requests）
+websockets>=12.0     # WebSocket 支持（Ollama 流式）
+pydantic>=2.0        # 数据验证
+click>=8.0           # CLI 框架
+rich>=13.0           # 终端美化
+inquirer>=3.0        # 交互式输入
